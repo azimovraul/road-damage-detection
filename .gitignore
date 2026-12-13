@@ -1,0 +1,39 @@
+# Local data, models, and experiment outputs
+data/
+runs/
+artifacts/
+
+# Environments and local caches
+.venv/
+venv/
+.cache/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.installed.cfg
+build/
+dist/
+
+# Test and tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Secrets and local environment overrides
+.env
+
+# Binary weights and archives
+*.pt
+*.pth
+*.onnx
+*.engine
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+*.part

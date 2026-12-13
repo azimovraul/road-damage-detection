@@ -1,0 +1,96 @@
+{
+  "weights": "artifacts\\models\\yolov8n_rdd2022_best.pt",
+  "dataset": "configs\\dataset.yaml",
+  "split": "test",
+  "imgsz": 640,
+  "val_iou": 0.6,
+  "overall": {
+    "precision": 0.6999,
+    "recall": 0.589,
+    "f1": 0.6397,
+    "map50": 0.6611,
+    "map50_95": 0.3416
+  },
+  "per_class": {
+    "longitudinal_crack": {
+      "class_id": 0,
+      "precision": 0.6734,
+      "recall": 0.5882,
+      "f1": 0.628,
+      "map50": 0.6543,
+      "map50_95": 0.3709
+    },
+    "transverse_crack": {
+      "class_id": 1,
+      "precision": 0.82,
+      "recall": 0.7135,
+      "f1": 0.763,
+      "map50": 0.7859,
+      "map50_95": 0.4312
+    },
+    "alligator_crack": {
+      "class_id": 2,
+      "precision": 0.7261,
+      "recall": 0.6846,
+      "f1": 0.7047,
+      "map50": 0.7433,
+      "map50_95": 0.3839
+    },
+    "pothole": {
+      "class_id": 3,
+      "precision": 0.5802,
+      "recall": 0.3698,
+      "f1": 0.4517,
+      "map50": 0.4608,
+      "map50_95": 0.1803
+    }
+  },
+  "error_analysis": {
+    "operating_conf": 0.25,
+    "operating_iou": 0.45,
+    "iou_match_threshold": 0.5,
+    "images_evaluated": 1275,
+    "per_class": {
+      "longitudinal_crack": {
+        "gt_instances": 510,
+        "tp": 302,
+        "fp": 159,
+        "fn": 208,
+        "precision_at_op_conf": 0.6551,
+        "recall_at_op_conf": 0.5922
+      },
+      "transverse_crack": {
+        "gt_instances": 171,
+        "tp": 123,
+        "fp": 31,
+        "fn": 48,
+        "precision_at_op_conf": 0.7987,
+        "recall_at_op_conf": 0.7193
+      },
+      "alligator_crack": {
+        "gt_instances": 298,
+        "tp": 204,
+        "fp": 87,
+        "fn": 94,
+        "precision_at_op_conf": 0.701,
+        "recall_at_op_conf": 0.6846
+      },
+      "pothole": {
+        "gt_instances": 340,
+        "tp": 133,
+        "fp": 89,
+        "fn": 207,
+        "precision_at_op_conf": 0.5991,
+        "recall_at_op_conf": 0.3912
+      }
+    },
+    "saved_error_visuals": [
+      "reports\\eval_test\\errors\\fp_1_China_MotorBike_000909.png",
+      "reports\\eval_test\\errors\\fp_2_China_MotorBike_000374.png",
+      "reports\\eval_test\\errors\\fp_3_China_MotorBike_000801.png",
+      "reports\\eval_test\\errors\\fn_1_India_001722.png",
+      "reports\\eval_test\\errors\\fn_2_Czech_001243.png",
+      "reports\\eval_test\\errors\\fn_3_India_008971.png"
+    ]
+  }
+}

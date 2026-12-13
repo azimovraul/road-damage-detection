@@ -1,0 +1,29 @@
+{
+  "pt_weights": "artifacts\\models\\yolov8n_rdd2022_best.pt",
+  "onnx_model": "artifacts\\models\\yolov8n_rdd2022.onnx",
+  "onnx_size_mb": 12.184,
+  "pt_size_mb": 6.207,
+  "opset": 17,
+  "nms_embedded": false,
+  "input_name": "images",
+  "input_shape": [
+    1,
+    3,
+    640,
+    640
+  ],
+  "output_name": "output0",
+  "output_shape": [
+    1,
+    8,
+    8400
+  ],
+  "images_compared": 25,
+  "raw_tensor_max_abs_diff": 0.00280762,
+  "raw_tensor_mean_abs_diff": 1.284e-05,
+  "total_pt_detections": 67,
+  "total_onnx_detections": 67,
+  "exact_detection_count_matches": 25,
+  "mean_matched_iou": 1.0,
+  "max_matched_conf_delta": 2e-06
+}

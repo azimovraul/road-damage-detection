@@ -1,0 +1,18 @@
+{
+  "image_width": 512,
+  "image_height": 512,
+  "inference_time_ms": 25.066,
+  "detections": [
+    {
+      "class_id": 3,
+      "class_name": "pothole",
+      "confidence": 0.611934,
+      "bbox_xyxy": [
+        108,
+        97,
+        130,
+        113
+      ]
+    }
+  ]
+}

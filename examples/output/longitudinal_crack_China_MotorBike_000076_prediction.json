@@ -1,0 +1,51 @@
+{
+  "image_width": 512,
+  "image_height": 512,
+  "inference_time_ms": 30.023,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "alligator_crack",
+      "confidence": 0.753509,
+      "bbox_xyxy": [
+        3,
+        341,
+        201,
+        406
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "longitudinal_crack",
+      "confidence": 0.67746,
+      "bbox_xyxy": [
+        13,
+        214,
+        512,
+        347
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "longitudinal_crack",
+      "confidence": 0.677312,
+      "bbox_xyxy": [
+        73,
+        408,
+        109,
+        511
+      ]
+    },
+    {
+      "class_id": 1,
+      "class_name": "transverse_crack",
+      "confidence": 0.284052,
+      "bbox_xyxy": [
+        0,
+        304,
+        139,
+        338
+      ]
+    }
+  ]
+}

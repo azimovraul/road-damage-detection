@@ -1,0 +1,42 @@
+[
+  {
+    "category": "longitudinal_crack",
+    "source_image": "China_MotorBike_000076.jpg",
+    "input_file": "examples/input/longitudinal_crack_China_MotorBike_000076.jpg",
+    "annotated_png": "examples/output/longitudinal_crack_China_MotorBike_000076_annotated.png",
+    "prediction_json": "examples/output/longitudinal_crack_China_MotorBike_000076_prediction.json",
+    "detection_count": 4
+  },
+  {
+    "category": "transverse_crack",
+    "source_image": "China_MotorBike_000077.jpg",
+    "input_file": "examples/input/transverse_crack_China_MotorBike_000077.jpg",
+    "annotated_png": "examples/output/transverse_crack_China_MotorBike_000077_annotated.png",
+    "prediction_json": "examples/output/transverse_crack_China_MotorBike_000077_prediction.json",
+    "detection_count": 2
+  },
+  {
+    "category": "alligator_crack",
+    "source_image": "China_MotorBike_000075.jpg",
+    "input_file": "examples/input/alligator_crack_China_MotorBike_000075.jpg",
+    "annotated_png": "examples/output/alligator_crack_China_MotorBike_000075_annotated.png",
+    "prediction_json": "examples/output/alligator_crack_China_MotorBike_000075_prediction.json",
+    "detection_count": 1
+  },
+  {
+    "category": "pothole",
+    "source_image": "China_MotorBike_000078.jpg",
+    "input_file": "examples/input/pothole_China_MotorBike_000078.jpg",
+    "annotated_png": "examples/output/pothole_China_MotorBike_000078_annotated.png",
+    "prediction_json": "examples/output/pothole_China_MotorBike_000078_prediction.json",
+    "detection_count": 1
+  },
+  {
+    "category": "no_detection",
+    "source_image": "China_MotorBike_000366.jpg",
+    "input_file": "examples/input/no_detection_China_MotorBike_000366.jpg",
+    "annotated_png": "examples/output/no_detection_China_MotorBike_000366_annotated.png",
+    "prediction_json": "examples/output/no_detection_China_MotorBike_000366_prediction.json",
+    "detection_count": 0
+  }
+]

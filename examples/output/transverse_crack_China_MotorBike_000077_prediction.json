@@ -1,0 +1,29 @@
+{
+  "image_width": 512,
+  "image_height": 512,
+  "inference_time_ms": 29.218,
+  "detections": [
+    {
+      "class_id": 1,
+      "class_name": "transverse_crack",
+      "confidence": 0.788977,
+      "bbox_xyxy": [
+        241,
+        146,
+        510,
+        199
+      ]
+    },
+    {
+      "class_id": 1,
+      "class_name": "transverse_crack",
+      "confidence": 0.699059,
+      "bbox_xyxy": [
+        0,
+        220,
+        423,
+        267
+      ]
+    }
+  ]
+}
